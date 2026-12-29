@@ -1221,7 +1221,7 @@
   function createFighter(isPlayer) {
     return {
       isPlayer,
-      name: isPlayer ? '中華英雄' : ['血劍魔尊', '白髮劍客', '櫻花劍姬', '冥界神女'][stage - 1],
+      name: isPlayer ? '英雄' : ['血劍魔尊', '白髮劍客', '櫻花劍姬', '冥界神女'][stage - 1],
       level: isPlayer ? 75 : (75 + stage * 5),
       x: isPlayer ? 360 : 900,
       y: GROUND_Y,
